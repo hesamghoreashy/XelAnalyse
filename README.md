@@ -107,8 +107,9 @@ Use, copying, modification, redistribution, and other rights are governed by the
 
 - GitHub: [@hesamghoreashy](https://github.com/hesamghoreashy)
 - LinkedIn: See the LinkedIn link on my GitHub profile.
+- WebSite : [Hesam Tech](https://hesamghoreashy.github.io/)
 
-For bug reports, feature requests, or suggestions, please use the **Issues** section of this repository.
+For bug reports, feature requests, or suggestions, please use the **Issues** section of this repository or [Contact Me](https://hesamghoreashy.github.io/contact/) section in my site.
 
 ## Disclaimer
 
